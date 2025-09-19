@@ -22,6 +22,11 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=Maddy-bit&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Maddy-bit&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+
+## 🏆 LeetCode Badges
+![](https://img.shields.io/badge/LeetCode-maddy-bit-orange?style=for-the-badge&logo=leetcode)
+
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Maddy-bit&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
