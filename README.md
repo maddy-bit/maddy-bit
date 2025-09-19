@@ -25,6 +25,7 @@
 
 ## 🏆 LeetCode Badges
 ![](https://img.shields.io/badge/LeetCode-maddy-bit-orange?style=for-the-badge&logo=leetcode)
+![](https://github.com/badges/shields/raw/master/package.json)
 
 
 ## 🏆 GitHub Trophies
